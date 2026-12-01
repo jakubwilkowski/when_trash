@@ -10,4 +10,4 @@
 | Metal i plastik | 2026-12-16 |
 
 
-*Last updated: 2026-11-30 09:11:13*
+*Last updated: 2026-12-01 16:46:38*
