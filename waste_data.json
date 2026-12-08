@@ -1,9 +1,5 @@
 [
   {
-    "waste_type": "Odpady zielone",
-    "next_collection_date": "2026-12-07"
-  },
-  {
     "waste_type": "Bio",
     "next_collection_date": "2026-12-11"
   },
@@ -22,5 +18,9 @@
   {
     "waste_type": "Papier",
     "next_collection_date": "2026-12-31"
+  },
+  {
+    "waste_type": "Odpady zielone",
+    "next_collection_date": "2027-01-05"
   }
 ]
