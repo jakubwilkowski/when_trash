@@ -1,9 +1,5 @@
 [
   {
-    "waste_type": "Metal i plastik",
-    "next_collection_date": "2026-12-16"
-  },
-  {
     "waste_type": "Niesegregowane komunalne",
     "next_collection_date": "2026-12-17"
   },
@@ -22,5 +18,9 @@
   {
     "waste_type": "Szkło",
     "next_collection_date": "2027-01-13"
+  },
+  {
+    "waste_type": "Metal i plastik",
+    "next_collection_date": "2027-01-14"
   }
 ]
